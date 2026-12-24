@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Ne işe yarar? İleride şifre/API anahtarı (.env) veya Python'ın oluşturduğu gereksiz önbellek dosyaları yanlışlıkla GitHub'a yüklenmesin diye onları gizler.
